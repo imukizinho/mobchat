@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "mobchat",
+    "name": "MobChat",
+    "description": "Converse com mobs usando IA. Eles lembram de voce e das conversas.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": []
+  }
+]
